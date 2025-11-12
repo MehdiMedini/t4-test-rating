@@ -7,3 +7,5 @@ def rate_note(note :int) -> str:
         return "good"
     if note >= 14 and note <16:
         return "very good"
+    if note == 17:
+        return "excellent"
